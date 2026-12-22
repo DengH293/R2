@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r2-registration"
+version = "1.0.0"
+description = "R2: Geometric Regressors Are Effective Point Cloud Registration Learners (ICLR 2027)"
+requires-python = ">=3.10"
+dependencies = ["numpy<2", "scipy", "tqdm"]
+
+[project.scripts]
+r2-train = "train:main"
+r2-eval = "evaluate:main"
+r2-tta = "r2.tta:main"
+
+[tool.setuptools]
+py-modules = ["train", "evaluate"]
+
+[tool.setuptools.packages.find]
+include = ["r2*"]
