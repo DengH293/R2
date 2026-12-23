@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://dengh293.github.io/r2-project-page/"><img src="docs/assets/project-page.svg" height="22" alt="Project Page"></a>&nbsp;
+  <a href="https://arxiv.org/abs/2612.37025"><img src="docs/assets/arxiv.svg" height="22" alt="arXiv:2612.37025"></a>&nbsp;
   <a href="https://openreview.net/forum?id=M2NMBKMStD"><img src="docs/assets/openreview.svg" height="22" alt="OpenReview"></a>&nbsp;
   <a href="https://huggingface.co/Dh293/R2"><img src="docs/assets/huggingface.svg" height="22" alt="Hugging Face"></a>
 </p>
