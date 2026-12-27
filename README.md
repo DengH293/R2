@@ -1,6 +1,10 @@
 <h1 align="center">
-  <a href="https://dengh293.github.io/r2-project-page/" title="R²: Geometric Regressors Are Effective Point Cloud Registration Learners">R²: Geometric Regressors Are&nbsp;Effective<br>Point Cloud Registration&nbsp;Learners</a>
+  <a href="https://dengh293.github.io/r2-project-page/" title="R²: Geometric Regressors Are Effective Point Cloud Registration Learners">R²: Geometric Regressors Are&nbsp;Effective<br> Point Cloud Registration&nbsp;Learners</a>
 </h1>
+
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
 <p align="center">
   <a href="https://dengh293.github.io/r2-project-page/"><img src="docs/assets/project-page.svg" height="22" alt="Project Page"></a>&nbsp;
@@ -24,8 +28,11 @@
   <em>3DLoMatch · Hotel 1 · 27.38% overlap</em> &nbsp;·&nbsp; <a href="https://dengh293.github.io/r2-project-page/">Explore in 3D →</a>
 </p>
 
-**R²** maps two partial scans into a shared 3D frame in one forward pass.
-We find mutual nearest neighbors in that frame and use SVD on the original point pairs to recover the rigid transformation.
+**R²** is a feed-forward model for pairwise point cloud registration. It predicts coordinates for both scans in a shared 3D frame.
+We match mutual nearest neighbors in that frame, then use SVD on the original point pairs to recover the rigid transform without RANSAC.
+
+[Download pretrained weights](https://huggingface.co/Dh293/R2) and [run the evaluation](#evaluation).
+Each indoor checkpoint works on both 3DMatch and its low-overlap counterpart, 3DLoMatch. KITTI Odometry uses a separate checkpoint.
 
 <details>
 <summary><strong>How R² learns the shared frame</strong></summary>
@@ -199,7 +206,7 @@ sh scripts/train.sh -g 4 -d kitti -c r2_kitti -n r2_kitti
 `-g` sets the GPU count, `-d` the dataset, `-c` the [configuration](configs) and `-n` the run name.
 After each epoch, training saves `latest.pth` and updates `best_val.pth` only if validation recall improves.
 Find both files under `outputs/<dataset>/<run_name>/<experiment>/<timestamp>/checkpoints/`.
-Pass `--resume path/to/latest.pth` to continue a run or `--weight path/to/model.pth` to initialize weights.
+When launching `train.py` with `torchrun`, pass `--resume path/to/latest.pth` to continue a run or `--weight path/to/model.pth` to initialize weights.
 
 <details>
 <summary>Four-GPU indoor training</summary>
