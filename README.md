@@ -183,6 +183,8 @@ Results are written to `R2_SAVE_DIR` (`3dmatch_summary.json` / `3dlomatch_summar
 
 ## 🚅 Training
 
+The 200-epoch **Retrained** run on 3DMatch took about 33 hours and 10 minutes on two RTX 4090 GPUs, including validation and checkpointing.
+
 ```bash
 # Original indoor model · 2 GPUs × 8 pairs · 200 epochs
 sh scripts/train.sh -g 2 -d 3dmatch -c r2_3dmatch_original -n r2_original
