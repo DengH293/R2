@@ -1,6 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="118" height="22" viewBox="0 0 118 22" role="img" aria-label="Hugging Face"><title>Hugging Face</title>
-<rect width="118" height="22" rx="4" fill="#c97a00"/>
-<path fill="#122443" fill-opacity=".24" d="M4 0h21v22H4q-4 0-4-4V4q0-4 4-4"/>
-<g stroke="white" fill="none" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"><path d="M12.5 5v8.5M9.2 10.5l3.3 3.3 3.3-3.3M6.8 16.5h11.4"/></g>
-<text x="71.5" y="15.4" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="12.4" font-weight="bold" text-anchor="middle">Hugging Face</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="20" role="img" aria-label="Model weights">
+<title>Model weights</title>
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#fff" stop-opacity=".12"/>
+<stop offset="1" stop-color="#000" stop-opacity=".06"/>
+</linearGradient>
+<clipPath id="c">
+<rect width="80" height="20" rx="3"/>
+</clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="26" height="20" fill="#555"/>
+<rect x="26" width="54" height="20" fill="#dfb317"/>
+<rect width="80" height="20" fill="url(#f)"/>
+</g>
+<g font-size="11" font-family="Verdana,Segoe UI Emoji,sans-serif" text-anchor="middle" fill="#fff">
+<g transform="translate(0 1)" fill="#010101" opacity=".3">
+<text x="13" y="14">🤗</text>
+<text x="53" y="14">Weights</text>
+</g>
+<text x="13" y="14">🤗</text>
+<text x="53" y="14">Weights</text>
+</g>
 </svg>

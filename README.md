@@ -1,23 +1,20 @@
-<h1 align="center">
-  <a href="https://dengh293.github.io/r2-project-page/" title="R²: Geometric Regressors Are Effective Point Cloud Registration Learners">R²: Geometric Regressors Are&nbsp;Effective<br> Point Cloud Registration&nbsp;Learners</a>
-</h1>
+<h2 align="center">R²: Geometric Regressors Are Effective Point Cloud Registration&nbsp;Learners</h2>
 
 <p align="center">
-  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
-</p>
-
-<p align="center">
-  <a href="https://dengh293.github.io/r2-project-page/"><img src="docs/assets/project-page.svg" height="22" alt="Project Page"></a>&nbsp;
-  <a href="https://arxiv.org/abs/2612.37025"><img src="docs/assets/arxiv.svg" height="22" alt="arXiv:2612.37025"></a>&nbsp;
-  <a href="https://openreview.net/forum?id=M2NMBKMStD"><img src="docs/assets/openreview.svg" height="22" alt="OpenReview"></a>&nbsp;
-  <a href="https://huggingface.co/Dh293/R2"><img src="docs/assets/huggingface.svg" height="22" alt="Hugging Face"></a>
-</p>
-
-<p align="center">
-  <strong>Hao Deng</strong><sup>1</sup>, Xiangtai Yang<sup>1</sup>, Runzhao Yao<sup>2</sup>, Hao Hu<sup>1</sup>,
-  Zhiqiang Tian<sup>1</sup>, Lin Wang<sup>3,*</sup>, Shaoyi Du<sup>1,*</sup><br>
-  <sup>1</sup>Xi'an Jiaotong University &nbsp;·&nbsp; <sup>2</sup>Nankai University &nbsp;·&nbsp; <sup>3</sup>Northwest University &nbsp;·&nbsp; <sup>*</sup>Corresponding authors<br>
+  <strong>Hao&nbsp;Deng</strong><sup>1</sup>, Xiangtai&nbsp;Yang<sup>1</sup>, Runzhao&nbsp;Yao<sup>2</sup>, Hao&nbsp;Hu<sup>1</sup>,
+  Zhiqiang&nbsp;Tian<sup>1</sup>, Lin&nbsp;Wang<sup>3,*</sup>, Shaoyi&nbsp;Du<sup>1,*</sup><br>
+  <sub><sup>1</sup>Xi'an&nbsp;Jiaotong&nbsp;University &nbsp;·&nbsp; <sup>2</sup>Nankai&nbsp;University &nbsp;·&nbsp; <sup>3</sup>Northwest&nbsp;University &nbsp;·&nbsp; <sup>*</sup>Corresponding&nbsp;authors</sub><br>
   <strong>ICLR 2027</strong>
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.37025" title="arXiv 2612.37025"><img height="20" src="docs/assets/arxiv.svg" alt="arXiv 2612.37025"></a>
+  <a href="https://dengh293.github.io/r2-project-page/" title="Project page"><img height="20" src="docs/assets/project-page.svg" alt="Project page"></a>
+  <a href="https://huggingface.co/Dh293/R2" title="Model weights"><img height="20" src="docs/assets/huggingface.svg" alt="Model weights"></a>
+</p>
+
+<p align="center">
+  <sub><strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a></sub>
 </p>
 
 <p align="center">

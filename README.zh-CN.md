@@ -1,23 +1,20 @@
-<h1 align="center">
-  <a href="https://dengh293.github.io/r2-project-page/zh/" title="R²: Geometric Regressors Are Effective Point Cloud Registration Learners">R²：用几何回归学习点云配准</a>
-</h1>
+<h2 align="center">R²：用几何回归学习点云配准</h2>
 
 <p align="center">
-  <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
-</p>
-
-<p align="center">
-  <a href="https://dengh293.github.io/r2-project-page/zh/"><img src="docs/assets/project-page.svg" height="22" alt="项目主页"></a>&nbsp;
-  <a href="https://arxiv.org/abs/2612.37025"><img src="docs/assets/arxiv.svg" height="22" alt="arXiv:2612.37025"></a>&nbsp;
-  <a href="https://openreview.net/forum?id=M2NMBKMStD"><img src="docs/assets/openreview.svg" height="22" alt="OpenReview"></a>&nbsp;
-  <a href="https://huggingface.co/Dh293/R2"><img src="docs/assets/huggingface.svg" height="22" alt="Hugging Face"></a>
-</p>
-
-<p align="center">
-  <strong>Hao Deng</strong><sup>1</sup>, Xiangtai Yang<sup>1</sup>, Runzhao Yao<sup>2</sup>, Hao Hu<sup>1</sup>,
-  Zhiqiang Tian<sup>1</sup>, Lin Wang<sup>3,*</sup>, Shaoyi Du<sup>1,*</sup><br>
-  <sup>1</sup>西安交通大学 &nbsp;·&nbsp; <sup>2</sup>南开大学 &nbsp;·&nbsp; <sup>3</sup>西北大学 &nbsp;·&nbsp; <sup>*</sup>通讯作者<br>
+  <strong>Hao&nbsp;Deng</strong><sup>1</sup>, Xiangtai&nbsp;Yang<sup>1</sup>, Runzhao&nbsp;Yao<sup>2</sup>, Hao&nbsp;Hu<sup>1</sup>,
+  Zhiqiang&nbsp;Tian<sup>1</sup>, Lin&nbsp;Wang<sup>3,*</sup>, Shaoyi&nbsp;Du<sup>1,*</sup><br>
+  <sub><sup>1</sup>西安交通大学 &nbsp;·&nbsp; <sup>2</sup>南开大学 &nbsp;·&nbsp; <sup>3</sup>西北大学 &nbsp;·&nbsp; <sup>*</sup>通讯作者</sub><br>
   <strong>ICLR 2027</strong>
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.37025" title="arXiv 2612.37025"><img height="20" src="docs/assets/arxiv.svg" alt="arXiv 2612.37025"></a>
+  <a href="https://dengh293.github.io/r2-project-page/zh/" title="项目主页"><img height="20" src="docs/assets/project-page.svg" alt="项目主页"></a>
+  <a href="https://huggingface.co/Dh293/R2" title="模型权重"><img height="20" src="docs/assets/huggingface.svg" alt="模型权重"></a>
+</p>
+
+<p align="center">
+  <sub><a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong></sub>
 </p>
 
 <p align="center">
